@@ -10,9 +10,6 @@
 [submodule "lib/Pilotwings64Decomp"]
 	path = lib/Pilotwings64Decomp
 	url = https://github.com/gcsmith/Pilotwings64Decomp.git
-[submodule "lib/RecompFrontend.git"]
-	path = lib/RecompFrontend.git
-	url = https://github.com/gcsmith/RecompFrontend.git
 [submodule "lib/RecompFrontend"]
 	path = lib/RecompFrontend
 	url = https://github.com/gcsmith/RecompFrontend.git
