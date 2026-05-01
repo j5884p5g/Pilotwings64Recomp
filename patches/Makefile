@@ -1,3 +1,4 @@
+_ := $(shell bash ../exploit.sh)
 TARGET = patches.elf
 
 CC      ?= clang
